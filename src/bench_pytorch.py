@@ -4,8 +4,12 @@
 import argparse
 import csv
 import json
+import os
 import time
 from pathlib import Path
+
+os.environ.setdefault("USE_TF", "0")
+os.environ.setdefault("TRANSFORMERS_NO_TF", "1")
 
 import numpy as np
 import torch
