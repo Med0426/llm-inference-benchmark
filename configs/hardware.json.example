@@ -1,0 +1,18 @@
+{
+  "timestamp_utc": "2026-01-01T00:00:00Z",
+  "hostname": "colab-t4-instance",
+  "os": "Linux-6.1.85+-x86_64-with-glibc2.35",
+  "python_version": "3.10.12",
+  "gpu": {
+    "name": "Tesla T4",
+    "vram_total_mb": 15360,
+    "driver_version": "535.104.05",
+    "cuda_version": "12.2"
+  },
+  "packages": {
+    "torch": "2.4.1",
+    "transformers": "4.45.2",
+    "vllm": "0.6.3.post1",
+    "bitsandbytes": "0.44.1"
+  }
+}

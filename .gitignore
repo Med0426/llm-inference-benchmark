@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+results/raw_runs/*.csv
+results/raw_runs/*.json
+!results/raw_runs/.gitkeep
