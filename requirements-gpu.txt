@@ -1,10 +1,9 @@
-# Remote Linux + NVIDIA GPU dependencies
-# Install on target GPU machine (e.g., Colab T4, RunPod L4/A10G/4090)
+# Remote Linux + NVIDIA GPU dependencies (compatible with Python 3.10-3.13 / Colab T4)
 -r requirements.txt
-torch==2.4.1
-transformers==4.45.2
-accelerate==1.0.1
-bitsandbytes==0.44.1
-vllm==0.6.3.post1
-nvidia-ml-py==12.560.30
-lm-eval==0.4.5
+torch>=2.5.0
+transformers>=4.45.2
+accelerate>=1.0.1
+bitsandbytes>=0.44.1
+vllm>=0.6.3
+nvidia-ml-py>=12.560.30
+lm-eval>=0.4.5
